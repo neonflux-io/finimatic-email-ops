@@ -1,5 +1,3 @@
-.env
-.env.*
 !.env.example
 !backend/*.env.example
 !frontend/.env.example
@@ -38,3 +36,7 @@ browser-evidence/
 verification_artifacts/
 frontend-token-verification.png
 docs/intelligence/build-check/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat

@@ -33,6 +33,8 @@ from app.suppressions.router import router as suppressions_router
 from app.followups.service import process_due_followups
 from app.templates.router import router as templates_router
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 

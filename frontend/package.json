@@ -1,8 +1,8 @@
 {
   "type": "module",
   "scripts": {
-    "dev": "vite --host localhost",
-    "build": "tsc && vite build",
+    "dev": "node init && vite --host localhost",
+    "build": "node init && tsc && vite build",
     "preview": "vite preview --host localhost"
   },
   "dependencies": {
